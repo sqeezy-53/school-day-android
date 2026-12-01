@@ -10,15 +10,16 @@
 </p>
 
 <details>
-<summary>Настройки приложения</summary>
+<summary>Настройки и рюкзак</summary>
 
 <img src="docs/screenshots/settings.png" width="230" alt="Настройки School Day на Android">
+<img src="docs/screenshots/backpack.png" width="230" alt="Рюкзак на Android">
 
 </details>
 
 ## Установка
 
-**Android 8.0 и новее.** Скачайте APK и откройте его на телефоне. Если Android запросит разрешение на установку из этого источника, подтвердите её в системном диалоге. [Выпуски Android](https://github.com/sqeezy-53/school-day-android/releases)
+**Android 8.0 и новее.** Скачайте APK и откройте его на телефоне. Если Android запросит разрешение на установку из этого источника, подтвердите её в системном диалоге. [Скачать APK](https://github.com/sqeezy-53/school-day-android/releases/latest)
 
 Для обновления откройте APK новой версии. При переходе с отладочной сборки сначала экспортируйте данные, затем установите выпуск и импортируйте сохранённую копию. [Как перейти с отладочной версии](docs/release.md)
 
