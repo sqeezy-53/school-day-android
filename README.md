@@ -19,7 +19,7 @@
 
 ## Установка
 
-**Android 8.0 и новее.** Скачайте APK и откройте его на телефоне. Если Android запросит разрешение на установку из этого источника, подтвердите её в системном диалоге. [Скачать APK 1.1.1](https://github.com/sqeezy-53/school-day-android/releases/download/v1.1.1/school-day-1.1.1-android.apk) · [Выпуски](https://github.com/sqeezy-53/school-day-android/releases/latest)
+**Android 8.0 и новее.** Скачайте APK и откройте его на телефоне. Если Android запросит разрешение на установку из этого источника, подтвердите её в системном диалоге. [Скачать APK 1.1.2](https://github.com/sqeezy-53/school-day-android/releases/download/v1.1.2/school-day-1.1.2-android.apk) · [Выпуски](https://github.com/sqeezy-53/school-day-android/releases/latest)
 
 Для обновления откройте APK новой версии. При переходе с отладочной сборки сначала экспортируйте данные, затем установите выпуск и импортируйте сохранённую копию. [Как перейти с отладочной версии](docs/release.md)
 
