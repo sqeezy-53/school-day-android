@@ -5,9 +5,9 @@ def centralMirror = "https://maven-central.storage-download.googleapis.com/maven
 
 gradle.settingsEvaluated { settings ->
     [settings.pluginManagement.repositories, settings.dependencyResolutionManagement.repositories].each { repositories ->
-        repositories.withType(MavenArtifactRepository).configureEach {
-            if (url.host == "repo.maven.apache.org" && url.path.replaceAll(/\/$/, "") == "/maven2") {
-                url = uri(centralMirror)
+        repositories.withType(MavenArtifactRepository).configureEach { repository ->
+            if (repository.url?.host == "repo.maven.apache.org") {
+                repository.setUrl(centralMirror)
             }
         }
     }
