@@ -1,9 +1,21 @@
+import org.gradle.api.artifacts.repositories.MavenArtifactRepository
 import org.gradle.api.tasks.testing.Test
+
+def centralMirror = "https://maven-central.storage-download.googleapis.com/maven2"
+
+gradle.settingsEvaluated { settings ->
+    [settings.pluginManagement.repositories, settings.dependencyResolutionManagement.repositories].each { repositories ->
+        repositories.withType(MavenArtifactRepository).configureEach {
+            if (url.host == "repo.maven.apache.org" && url.path.replaceAll(/\/$/, "") == "/maven2") {
+                url = uri(centralMirror)
+            }
+        }
+    }
+}
 
 gradle.projectsEvaluated {
     gradle.rootProject.project(":app").tasks.withType(Test).configureEach {
-        systemProperty("robolectric.dependency.repo.url",
-            "https://maven-central.storage-download.googleapis.com/maven2")
+        systemProperty("robolectric.dependency.repo.url", centralMirror)
         systemProperty("robolectric.dependency.repo.id", "google-maven-central")
     }
 }
